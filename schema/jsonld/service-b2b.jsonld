@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://www.example.com/services/enterprise-website/#service",
+  "name": "企业官网定制开发服务",
+  "serviceType": "Website Design and Development",
+  "url": "https://www.example.com/services/enterprise-website/",
+  "description": "面向中小企业与工厂的 WordPress 企业官网定制服务，含需求梳理、UI 设计、响应式开发、SEO/GEO 基础配置、源码交付与一年运维支持。",
+  "provider": {
+    "@id": "https://www.example.com/#organization"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "中国"
+  },
+  "offers": {
+    "@type": "Offer",
+    "priceCurrency": "CNY",
+    "price": "3000",
+    "description": "定制开发方案 3000 元起，最终价格按页面数量、功能与设计要求评估。",
+    "availability": "https://schema.org/InStock",
+    "url": "https://www.example.com/services/enterprise-website/"
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "建站服务档位",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "name": "模板标准版",
+        "price": "980",
+        "priceCurrency": "CNY",
+        "description": "成品模板部署、Logo 与内容替换、移动端适配、基础 SEO。"
+      },
+      {
+        "@type": "Offer",
+        "name": "定制开发版",
+        "price": "3000",
+        "priceCurrency": "CNY",
+        "description": "按需设计开发、源码交付、表单与数据统计、一年技术支持。"
+      },
+      {
+        "@type": "Offer",
+        "name": "GEO 城市分站版",
+        "price": "1199",
+        "priceCurrency": "CNY",
+        "description": "在主站下配置 10 个城市/区域分站，独立 TDK、FAQ 与 sitemap，适合本地获客。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "@id": "https://www.example.com/#localbusiness",
+  "name": "示例建站工作室（上海）",
+  "image": "https://www.example.com/wp-content/uploads/cover.jpg",
+  "url": "https://www.example.com/",
+  "telephone": "+86-21-00000000",
+  "priceRange": "¥¥",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "示例路 88 号 12 层",
+    "addressLocality": "浦东新区",
+    "addressRegion": "上海市",
+    "postalCode": "200120",
+    "addressCountry": "CN"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 31.2304,
+    "longitude": 121.5404
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "09:00",
+      "closes": "18:00"
+    }
+  ],
+  "areaServed": [
+    { "@type": "City", "name": "上海" },
+    { "@type": "City", "name": "苏州" },
+    { "@type": "City", "name": "杭州" }
+  ],
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "企业官网模板站建设",
+        "description": "WordPress 响应式模板部署、内容填充与基础 SEO 配置。"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "官网定制开发",
+        "description": "从 0 设计开发，源码与设计稿交付，含一年技术支持。"
+      }
+    }
+  ]
+}

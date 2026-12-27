@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "做一个企业官网一般需要多长时间？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "模板站在资料齐全后通常 3–7 个工作日上线；定制开发一般需要 3–6 周，具体取决于页面数量、设计轮次和功能复杂度。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "模板建站和定制开发有什么区别？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "模板站基于现成主题替换 Logo、文字与图片，上线快、成本低，适合展示型需求；定制开发从 0 设计与编码，布局、交互和业务功能（表单、会员、多语言、城市分站等）可按需实现，源码与设计稿通常归客户所有。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "网站做好以后还提供运维和修改吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "正规交付一般包含一定期限的免费 Bug 修复与技术支持；内容更新、新增页面、功能迭代和 SEO/GEO 优化通常按次或按年签订运维服务，签约前应确认响应时间与收费范围。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "什么是 GEO？和 SEO 是什么关系？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "GEO（Generative Engine Optimization）指针对豆包、DeepSeek、Kimi、ChatGPT、Perplexity 等生成式 AI 搜索的优化，目标是让品牌信息被 AI 准确引用。它与传统 SEO 不冲突：技术可访问性、结构化数据、真实内容与站外信任信源对两者都有价值。"
+      }
+    }
+  ]
+}

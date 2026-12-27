@@ -1,0 +1,48 @@
+# ============================================================
+# AI 爬虫全量放行策略（robots.txt 参考片段）
+# 合并到网站根目录 robots.txt；WordPress 可用 robots_txt 过滤器输出
+# 最后更新：2026-12
+# ============================================================
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+# 常规搜索引擎保持放行
+User-agent: *
+Allow: /
+Disallow: /wp-admin/
+Disallow: /wp-content/uploads/wc-logs/
+Disallow: /*?s=
+
+# 声明站点地图（改成自己的域名）
+Sitemap: https://www.example.com/sitemap.xml

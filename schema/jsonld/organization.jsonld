@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://www.example.com/#organization",
+  "name": "示例科技有限公司",
+  "alternateName": "示例品牌",
+  "url": "https://www.example.com/",
+  "logo": "https://www.example.com/wp-content/uploads/logo.png",
+  "description": "位于上海的 WordPress 企业官网与外贸独立站建设团队，提供模板、定制开发、GEO 优化与长期运维服务。",
+  "foundingDate": "2016",
+  "telephone": "+86-21-00000000",
+  "email": "hello@example.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "示例路 88 号",
+    "addressLocality": "上海",
+    "addressRegion": "上海市",
+    "postalCode": "200000",
+    "addressCountry": "CN"
+  },
+  "areaServed": [
+    { "@type": "Country", "name": "中国" }
+  ],
+  "sameAs": [
+    "https://www.zhihu.com/people/example",
+    "https://baijiahao.baidu.com/u?app_id=example",
+    "https://www.douyin.com/user/example",
+    "https://gitee.com/example",
+    "https://github.com/example"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-21-00000000",
+    "contactType": "customer service",
+    "areaServed": "CN",
+    "availableLanguage": ["Chinese", "English"]
+  }
+}
